@@ -1,3 +1,22 @@
 h1{
     color:blue;
 }
+.navbar{
+    border-width: 2px;
+    border-color: black;    
+    border-style: solid;
+    padding: 25px;
+    text-align: center;
+}
+.navbar a{
+    padding: 25px;
+    text-decoration: none;
+}
+.navbar a:hover{
+    background-color: rgb(11, 11, 11);
+}
+body{
+    margin: 0;
+    background-color: rgb(92, 148, 149);    
+
+}
